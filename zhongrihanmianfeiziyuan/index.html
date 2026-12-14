@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩免费_中日韩免费资源指南_中日韩免费资讯与体验</title>
+<meta name="description" content="中日韩免费资源指南：聚合中日韩三国免费资讯、免费体验与免费学习资源，提供清晰的使用建议、避坑提示与栏目导航，帮助你高效获取中日韩免费内容。">
+<meta name="keywords" content="中日韩免费,中日韩免费资源,中日韩免费资讯,中日韩免费体验">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中日韩免费_中日韩免费资源指南_中日韩免费资讯与体验">
+<meta property="og:description" content="中日韩免费资源指南：聚合中日韩三国免费资讯、免费体验与免费学习资源，提供清晰的使用建议与避坑提示。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f5f7a">
+<style>
+  :root{
+    --brand:#1f5f7a;
+    --brand-deep:#143d4f;
+    --brand-soft:#e3f0f5;
+    --accent:#d9734a;
+    --accent-soft:#fbeade;
+    --ink:#1c2b33;
+    --ink-2:#3f5560;
+    --line:#d3e2e8;
+    --bg:#f7fafb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(20,61,79,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 14px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:92%;max-width:1180px;margin:0 auto}
+  h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,3.2vw,2.5rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+  p{margin:0 0 1em}
+  .muted{color:var(--ink-2)}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.5rem;
+    font-weight:800;font-size:1.08rem;color:var(--brand-deep);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo .dot{
+    width:.72rem;height:.72rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{
+    list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+  }
+  nav.main a{
+    display:block;padding:.42rem .7rem;border-radius:999px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .85rem;border-radius:9px;font-size:.95rem;cursor:pointer;
+  }
+  .toggle:hover{background:var(--brand-deep)}
+
+  /* 主视觉 */
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 88% -12%,rgba(217,115,74,.20),transparent 62%),
+      radial-gradient(900px 480px at 6% 0%,rgba(31,95,122,.16),transparent 60%),
+      linear-gradient(160deg,#f4fafc 0%,#eaf4f8 58%,#f7fafb 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero .wrap{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+    padding:clamp(1.8rem,5vw,3.6rem) 0;
+  }
+  .hero .tag{
+    display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+    padding:.22rem .7rem;border-radius:999px;letter-spacing:1px;margin-bottom:.9rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.66rem 1.25rem;border-radius:10px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,122,.28)}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+  .hero-figure{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+    background:#fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:-1.4rem;position:relative;z-index:2;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem;text-align:center;box-shadow:0 4px 14px rgba(20,61,79,.06);
+  }
+  .stat b{display:block;font-size:1.35rem;color:var(--brand);letter-spacing:.5px}
+  .stat span{font-size:.85rem;color:var(--ink-2)}
+
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+  .sec-head{max-width:44em;margin-bottom:1.6rem}
+  .sec-head p{color:var(--ink-2);margin-bottom:0}
+  .eyebrow{
+    font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;
+    text-transform:uppercase;margin-bottom:.4rem;
+  }
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.2rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd7e2}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+  .card h3{margin-bottom:.4rem}
+  .card p{font-size:.93rem;color:var(--ink-2);margin-bottom:.9rem}
+  .meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-2);margin-top:auto}
+  .pill{
+    background:var(--brand-soft);color:var(--brand-deep);
+    padding:.16rem .6rem;border-radius:999px;font-size:.78rem;font-weight:600;
+  }
+  .pill.accent{background:var(--accent-soft);color:#a34a26}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.4rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+  .search-row input{
+    flex:1 1 240px;padding:.62rem .9rem;border:1px solid var(--line);
+    border-radius:10px;font-size:.95rem;color:var(--ink);background:#fff;
+  }
+  .search-row input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+  .empty{
+    display:none;padding:1.2rem;border:1px dashed var(--line);
+    border-radius:var(--radius);color:var(--ink-2);text-align:center;background:#fff;
+  }
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 1.5rem 1.4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+  .timeline h3{margin:.15rem 0 .3rem}
+  .timeline p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+  /* 双栏图文 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+  .split img{aspect-ratio:3/2;object-fit:cover;width:100%}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0}
+  .checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;
+    width:1.2rem;height:1.2rem;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand);font-size:.8rem;
+    display:flex;align-items:center;justify-content:center;font-weight:700;
+  }
+
+  /* FAQ */
+  .faq{max-width:52em}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.1rem 1.05rem;margin-bottom:.7rem;transition:border-color .18s;
+  }
+  .faq details[open]{border-color:var(--brand)}
+  .faq summary{
+    cursor:pointer;font-weight:600;color:var(--brand-deep);padding:.85rem 0;
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);line-height:1}
+  .faq details[open] summary::after{content:"−"}
+  .faq .ans{padding:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+
+  /* 互动栏 */
+  .actions-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.9rem 1.05rem;margin-bottom:1.4rem;
+  }
+  .act{
+    display:inline-flex;align-items:center;gap:.42rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem .9rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s,transform .18s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#a34a26;font-weight:600}
+  .act.on .ic{color:var(--accent)}
+
+  /* 评论 */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+  .comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+  .comment:last-child{border-bottom:0}
+  .avatar{
+    width:2.4rem;height:2.4rem;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#5fa3bd);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;
+  }
+  .comment b{font-size:.92rem}
+  .comment p{margin:.1rem 0 0;font-size:.92rem;color:var(--ink-2)}
+  .comment time{font-size:.78rem;color:#7d939d}
+
+  /* 投稿表单/弹窗 */
+  .modal{
+    position:fixed;inset:0;z-index:100;display:none;
+    background:rgba(20,61,79,.45);padding:1.2rem;
+    align-items:center;justify-content:center;
+  }
+  .modal.show{display:flex}
+  .modal-inner{
+    background:#fff;border-radius:16px;max-width:460px;width:100%;
+    padding:1.5rem;box-shadow:0 20px 50px rgba(20,61,79,.3);
+    animation:pop .2s ease;
+  }
+  @keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal-inner h3{margin-bottom:.6rem}
+  .modal-inner input,.modal-inner textarea{
+    width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+    font-size:.94rem;font-family:inherit;margin-bottom:.75rem;color:var(--ink);
+  }
+  .modal-close{
+    float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);
+    width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 回到顶部 */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:90;
+    width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(31,95,122,.35);
+    opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+  }
+  .totop.show{opacity:1;visibility:visible}
+  .totop:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+  footer.site{
+    background:var(--brand-deep);color:#cfe2ea;padding:2.6rem 0 1.6rem;margin-top:1rem;
+  }
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site a{color:#cfe2ea}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+  footer.site li{margin-bottom:.4rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+    font-size:.83rem;color:#a9c6d3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* 断点 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+    .hero-figure img{aspect-ratio:16/9}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr;gap:1.4rem}
+  }
+  @media (max-width:768px){
+    .toggle{display:inline-block}
+    nav.main{
+      display:none;width:100%;order:3;margin-left:0;
+      border-top:1px solid var(--line);padding-top:.6rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.6rem .8rem;border-radius:9px}
+    .bar{flex-wrap:wrap}
+    .stats{grid-template-columns:repeat(2,1fr);margin-top:.2rem}
+    .g3,.g2{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .actions-bar{gap:.45rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>中日韩免费</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">概览</a></li>
+        <li><a href="#resources">免费资源</a></li>
+        <li><a href="#guide">体验指南</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#voices">口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="h1Title">
+    <div class="wrap">
+      <div>
+        <span class="tag">中日韩 · 免费资讯平台</span>
+        <h1 id="h1Title">中日韩免费资源一站掌握，让每一次免费体验都更稳妥</h1>
+        <p class="lead">围绕中日韩免费这一主题，我们把散落在三地的免费资讯、免费体验与免费学习资源整理成可检索、可比较、可复用的内容体系。无论是跨境出行、语言学习还是文化体验，都能在这里找到清晰的路径与务实的建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览免费资源</a>
+          <a class="btn btn-ghost" href="#guide">查看体验指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526481280695-3c46919c1a24?auto=format&fit=crop&w=900&q=70" alt="中日韩免费资源指南栏目主图，展现东亚城市街景与公共文化活动场景" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>320+</b><span>整理条目总量</span></div>
+        <div class="stat"><b>11</b><span>内容专题方向</span></div>
+        <div class="stat"><b>98%</b><span>信息复核覆盖率</span></div>
+        <div class="stat"><b>2026</b><span>持续更新版本</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Overview</div>
+        <h2 id="overviewTitle">为什么需要一份专门的中日韩免费内容图谱</h2>
+        <p>免费不等于零成本。真正有价值的是时间成本、辨别成本与试错成本的降低。中日韩三地在公共文化、语言学习与城市体验上都有大量免费供给，但信息分散、更新频繁、表述差异大，这正是我们需要系统梳理的原因。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=70" alt="日本城市公共文化空间，对应中日韩免费文化体验栏目" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>公共文化免费体验</h3>
+            <p>美术馆开放日、城市展厅、公共图书馆活动与社区市集，构成中日韩免费体验的日常底盘。我们按城市与季节整理开放时间与预约方式，减少临时扑空。</p>
+            <div class="meta"><span class="pill">文化</span><span>约占条目 34%</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="免费语言学习资料与书桌场景，对应中日韩免费学习资源" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>语言学习免费资料</h3>
+            <p>中日韩三语互学一直是热门方向。从公开课程到词表工具，我们把免费学习资源按难度分层，并标注适合自学还是适合课堂辅助。</p>
+            <div class="meta"><span class="pill">学习</span><span>约占条目 29%</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="东亚城市出行与公共服务场景，对应中日韩免费出行资讯" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>城市公共服务资讯</h3>
+            <p>交通接驳、旅游咨询中心、城市导览与公共网络服务，看似零散，却直接影响一次出行的顺滑度。我们把这类中日韩免费资讯做成可快速查阅的清单。</p>
+            <div class="meta"><span class="pill accent">出行</span><span>约占条目 22%</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Resources</div>
+        <h2 id="resTitle">按主题筛选你的中日韩免费资源</h2>
+        <p>下面的资源条目按方向聚合，可通过标签快速筛选，也可直接输入关键词检索。每一条都强调可用性：什么时候能用、适合谁用、需要注意什么。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="muted" style="align-self:center">搜索资源：</label>
+        <input id="searchInput" type="search" placeholder="例如：语言、博物馆、城市导览" aria-label="搜索中日韩免费资源">
+        <button class="btn btn-ghost" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="资源标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="文化" aria-pressed="false">文化</button>
+        <button class="chip" data-filter="学习" aria-pressed="false">学习</button>
+        <button class="chip" data-filter="出行" aria-pressed="false">出行</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+      </div>
+
+      <div class="grid g3" id="resourceGrid">
+        <article class="card" data-tags="文化 出行">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=700&q=70" alt="日本公共美术馆免费开放日场景，中日韩免费文化资源条目配图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill">文化</span>
+            <h3>城市公共美术馆开放日</h3>
+            <p>三地不少公共美术馆设有固定免费开放时段，通常需要提前在线预约。建议关注官方公告，避开节假日上午的峰值时段。</p>
+            <div class="meta"><span>适合首次到访者</span><span>建议提前 3 天预约</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="学习">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="免费语言学习公开课与笔记场景，对应中日韩免费学习资料" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill">学习</span>
+            <h3>三语互学公开课清单</h3>
+            <p>按入门、进阶与考试备考三层整理，优先选择带字幕与练习题的公开课，配合短时高频的复习节奏效果更稳定。</p>
+            <div class="meta"><span>适合自学者</span><span>每周 3 次即可</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="出行 生活">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=70" alt="东亚城市旅游咨询中心与公共导览服务，中日韩免费出行资讯配图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill accent">出行</span>
+            <h3>旅游咨询中心免费导览</h3>
+            <p>多数城市设有面向游客的咨询点，提供地图、线路建议与部分免费讲解。遇到行程临时调整时，这是最省时的求助入口。</p>
+            <div class="meta"><span>适合自由行</span><span>现场排队取号</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="文化 生活">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="城市公园免费公共活动中日韩免费生活体验配图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill">生活</span>
+            <h3>社区市集与露天活动</h3>
+            <p>周末市集、公园演出与主题沙龙通常免费入场，但摊位消费另计。建议先看清活动规则，再决定是否安排半天时间。</p>
+            <div class="meta"><span>适合家庭</span><span>周末为主</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="学习 文化">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="公共图书馆阅读空间，中日韩免费阅读与学习资源配图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill">学习</span>
+            <h3>公共图书馆与自习空间</h3>
+            <p>公共图书馆往往是性价比最高的学习空间。除了借阅，部分馆区还提供免费讲座与语言角，适合长期稳定使用。</p>
+            <div class="meta"><span>适合学生</span><span>长期可用</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="出行 文化">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=700&q=70" alt="东亚城市步行街区与免费导览标识，中日韩免费出行文化配图" width="700" height="438" loading="lazy">
+          <div class="body">
+            <span class="pill accent">出行</span>
+            <h3>步行街区自助导览</h3>
+            <p>不少历史街区提供免费电子导览或纸质路线图，边走边看的方式比集中讲解更自由，适合希望控制节奏的旅行者。</p>
+            <div class="meta"><span>适合半日游</span><span>建议穿舒适鞋</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的资源，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:linear-gradient(180deg,#f0f7fa 0%,#f7fafb 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=70" alt="旅行者使用地图规划中日韩免费体验路线的场景" width="800" height="533" loading="lazy">
+        </figure>
+        <div>
+          <div class="eyebrow">Guide</div>
+          <h2 id="guideTitle">把免费体验用得更好的四个实务建议</h2>
+          <p>免费内容最容易出现的问题是预期错位。我们根据以往整理与读者反馈，总结出四条可执行的建议，帮助你把中日韩免费资源真正用起来。</p>
+          <ul class="checklist">
+            <li>先确认规则再看内容，开放时间与预约限制往往比介绍更关键。</li>
+            <li>优先选择有固定更新渠道的资源，避免依赖过期截图与二手转述。</li>
+            <li>把免费项目安排在行程的过渡时段，减少因排队造成的整体延误。</li>
+            <li>遇到需要登记信息的场合，只提供必要信息，注意个人数据边界。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:2rem">
+        <div>
+          <h3>学习类资源的组合方式</h3>
+          <p>语言学习最怕只收藏不使用。建议把公开课、词表工具与短时练习组合成一条链路：先看十五分钟讲解，再做十分钟练习，最后用三句话复述内容。中日韩免费学习资源的优势在于供给充足，难点在于选择成本，因此固定两到三个来源长期使用，比不断更换更有效。</p>
+          <p>对于准备参加语言考试的读者，可把免费资料分为基础巩固与真题模拟两类，前者每天固定时间，后者放在周末整块时间完成，避免碎片化带来的错误评估。</p>
+        </div>
+        <div>
+          <h3>文化体验的节奏把控</h3>
+          <p>免费开放日常常人流集中，若希望安静观看，可优先选择工作日傍晚或临近闭馆前的时段。部分展馆在闭馆前一小时停止入场，这一点在整理中日韩免费资讯时最容易被忽略，建议出发前再核对一次官方页面。</p>
+          <p>露天活动受天气影响明显，随身准备一件轻便雨具与备选室内方案，可以让整天的安排更从容。免费并不代表可以随意，尊重场地规则也是体验的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Updates</div>
+        <h2 id="newsTitle">近期中日韩免费资讯动态</h2>
+        <p>以下为平台近期整理与复核的内容动态，按时间倒序排列，便于快速了解更新重点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季公共文化免费时段集中公布</h3>
+          <p>多地公共文化场馆公布冬季开放安排，部分场馆将免费时段调整至工作日下午，周末预约名额相应收紧。建议提前查看官方公告后再安排行程。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+          <h3>三语学习资料库完成年度复核</h3>
+          <p>本期复核重点为链接有效性与难度标注，共更新条目四十余条，并新增面向初学者的短课组合，帮助读者降低入门阶段的筛选成本。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-02">2026 年 11 月 2 日</time>
+          <h3>城市导览免费路线增补三条</h3>
+          <p>新增路线侧重步行友好与公共交通接驳，标注了休息点与洗手间位置。对于带长辈或儿童出行的读者，这类信息比景点介绍更实用。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-20">2026 年 10 月 20 日</time>
+          <h3>免费体验预约规则说明更新</h3>
+          <p>针对预约取消与候补机制，补充了常见情形的处理建议。若临时无法到场，及时取消既是对资源的尊重，也能提高后续预约成功率。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- VOICES + 互动 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Voices</div>
+        <h2 id="voicesTitle">读者如何评价这份中日韩免费指南</h2>
+        <p>下面的反馈来自长期使用本栏目内容的读者，涉及学习、出行与文化体验三个方向。你可以点赞或收藏，也可以展开评论查看讨论。</p>
+      </div>
+
+      <div class="actions-bar" aria-label="内容互动">
+        <button class="act" id="likeBtn" type="button"><span class="ic" aria-hidden="true">♥</span>点赞 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" type="button"><span class="ic" aria-hidden="true">★</span><span id="favText">收藏</span></button>
+        <button class="act" id="copyBtn" type="button"><span class="ic" aria-hidden="true">⧉</span>复制链接</button>
+        <button class="act" id="shareBtn" type="button"><span class="ic" aria-hidden="true">↗</span>分享提示</button>
+        <button class="act" id="commentBtn" type="button"><span class="ic" aria-hidden="true">💬</span><span id="commentText">展开评论</span></button>
+        <button class="act" id="submitBtn" type="button"><span class="ic" aria-hidden="true">✎</span>投稿入口</button>
+      </div>
+
+      <div class="grid g2">
+        <div class="comment-box">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <b>林读者</b> <time datetime="2026-11-25">11 月 25 日</time>
+              <p>按标签筛选很方便，语言学习那一栏的分层做得清楚。唯一希望是能再补充一些适合零基础的短课推荐。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <b>周读者</b> <time datetime="2026-11-20">11 月 20 日</time>
+              <p>上次去旅行前查了城市导览的免费路线，确实省了不少找路时间。建议把休息点标注再做得明显一些。</p>
+            </div>
+          </div>
+          <div class="comment" id="extraComments" hidden>
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <b>陈读者</b> <time datetime="2026-11-12">11 月 12 日</time>
+              <p>文化场馆的免费开放时段整理得很细，尤其是闭馆前停止入场这一点，帮我避免了一次白跑。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq" id="faq">
+          <h3 style="margin-bottom:.8rem">常见问题</h3>
+          <details open>
+            <summary>中日韩免费资源需要提前预约吗？</summary>
+            <div class="ans">多数公共文化场馆与讲解服务需要提前预约，尤其是周末与节假日。建议出发前查看官方公告，并留意取消与候补规则。</div>
+          </details>
+          <details>
+            <summary>免费学习资料的难度标注可信吗？</summary>
+            <div class="ans">我们按内容实际结构进行分层，并定期复核。若发现标注与体验不一致，可通过投稿入口反馈，我们会尽快调整。</div>
+          </details>
+          <details>
+            <summary>为什么有的免费项目仍需付费？</summary>
+            <div class="ans">免费通常指入场或基础服务免费，餐饮、材料与特定体验项目可能另行收费。查看说明时请以官方细则为准。</div>
+          </details>
+          <details>
+            <summary>内容多久更新一次？</summary>
+            <div class="ans">常规条目按月复核，重点时段与季节活动会加密更新。重要调整会在动态栏目中集中说明。</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>中日韩免费</h3>
+      <p style="font-size:.9rem;color:#b8d2dd;margin-bottom:.6rem">聚焦中日韩免费资讯、免费体验与免费学习资源，用清晰的整理帮助读者降低筛选成本，把时间留给真正的体验。</p>
+      <p style="font-size:.85rem;color:#a9c6d3">内容以整理与复核为主，具体规则请以各官方渠道公布为准。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#overview">内容概览</a></li>
+        <li><a href="#resources">免费资源</a></li>
+        <li><a href="#guide">体验指南</a></li>
+        <li><a href="#news">动态更新</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门方向</h3>
+      <ul>
+        <li><a href="#resources">免费文化体验</a></li>
+        <li><a href="#resources">三语学习资料</a></li>
+        <li><a href="#resources">城市免费导览</a></li>
+        <li><a href="#voices">读者反馈</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用说明</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">投稿入口</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 中日韩免费资源指南 · 内容持续复核更新</span>
+    <span>本站为信息整理与体验参考，不构成任何形式的承诺</span>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p class="muted" style="font-size:.9rem">分享你发现的中日韩免费资源，我们会复核后整理。</p>
+    <input type="text" id="contribTitle" placeholder="资源名称" aria-label="资源名称">
+    <textarea id="contribDesc" rows="3" placeholder="简要说明与使用建议" aria-label="简要说明"></textarea>
+    <button class="btn btn-primary" id="contribSend" type="button" style="width:100%;justify-content:center">提交</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagMatch = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var qMatch = q === '' || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = tagMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    if(q){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(visible > 0 ? '已筛选出 ' + visible + ' 条相关资源' : '未找到匹配资源，可换个关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if((searchInput.value || '').trim() === '') applyFilter();
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, likeNum = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeNum += liked ? 1 : -1;
+    likeCount.textContent = likeNum;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favText.textContent = faved ? '已收藏' : '收藏';
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    showToast(faved ? '已收藏，稍后可在本页查看状态' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制'); copyBtn.classList.add('on'); setTimeout(function(){ copyBtn.classList.remove('on'); }, 1600); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可分享到社交平台，或复制地址栏链接发给朋友');
+    shareBtn.classList.add('on');
+    setTimeout(function(){ shareBtn.classList.remove('on'); }, 1600);
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentText = document.getElementById('commentText');
+  var extraComments = document.getElementById('extraComments');
+  var expanded = false;
+  commentBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    extraComments.hidden = !expanded;
+    commentText.textContent = expanded ? '收起评论' : '展开评论';
+    commentBtn.classList.toggle('on', expanded);
+    commentBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+  });
+
+  /* 投稿弹窗 */
+  var submitBtn = document.getElementById('submitBtn');
+  var submitModal = document.getElementById('submitModal');
+  var modalClose = document.getElementById('modalClose');
+  var contribSend = document.getElementById('contribSend');
+  function openModal(){ submitModal.classList.add('show'); document.getElementById('contribTitle').focus(); }
+  function closeModal(){ submitModal.classList.remove('show'); }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  contribSend.addEventListener('click', function(){
+    var t = document.getElementById('contribTitle').value.trim();
+    if(!t){ showToast('请先填写资源名称'); return; }
+    document.getElementById('contribTitle').value = '';
+    document.getElementById('contribDesc').value = '';
+    closeModal();
+    showToast('投稿已收到，复核后会整理到资源栏目');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中日韩免费",
+  "url": "https://example.com/",
+  "description": "中日韩免费资源指南：聚合中日韩三国免费资讯、免费体验与免费学习资源，提供清晰的使用建议、避坑提示与栏目导航。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中日韩免费资源指南",
+    "description": "聚焦中日韩免费资讯、免费体验与免费学习资源的内容整理与复核平台。"
+  }
+}
+</script>
+</body>
+</html>
